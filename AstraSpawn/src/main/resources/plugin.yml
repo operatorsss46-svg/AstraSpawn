@@ -1,0 +1,11 @@
+name: AstraSpawn
+version: '1.0'
+main: pl.astrasmp.spawn.SpawnPlugin
+api-version: '1.21'
+commands:
+  spawn:
+    description: Spawn i regiony
+permissions:
+  spawn.use: { default: true }
+  spawn.admin: { default: op }
+  spawn.bypass: { default: op }
