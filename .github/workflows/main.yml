@@ -9,8 +9,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - run: mvn -B package
+      - run: mvn -B package -f AstraSpawn/pom.xml
       - uses: actions/upload-artifact@v4
         with:
           name: AstraSpawn
-          path: target/*.jar
+          path: AstraSpawn/target/*.jar
